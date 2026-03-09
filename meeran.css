@@ -1,0 +1,19 @@
+.full{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   align-items: center;
+    height: 600px;
+    gap: 15px;
+}
+.timmer{
+    border: 1px solid black;
+    height: 70px;
+    text-align: center;
+  border-radius:5px;
+    width: 50px;
+
+}
+.bun{
+    padding: 10px;
+}
